@@ -1,14 +1,14 @@
 import json
 import time
 import hashlib
-import httplib
+import http.client
 import base64
 import config
 #import gender_guesser.detector as gender
 
 class TextToSpeech:
     @classmethod
-    def text_to_speech_api(cls, text, name="", source_lang=None, async=False):
+    def text_to_speech_api(cls, text, name="", source_lang=None):
         voice, pitch, speed = cls.process_name_voice(name)
         print("LANG", source_lang)
         if source_lang is None:
@@ -33,12 +33,12 @@ class TextToSpeech:
             doc['voice']['name'] = voice
         body = json.dumps(doc)
 
-        conn = httplib.HTTPSConnection("texttospeech.googleapis.com", 443)
+        conn = http.client.HTTPSConnection("texttospeech.googleapis.com", 443)
         conn.request("POST", uri, body)
         rep = conn.getresponse()
         data = rep.read()
         data = json.loads(data)
-        #print data
+        #print(data)
         file_contents = base64.b64decode(data['audioContent'])
         return file_contents
 
