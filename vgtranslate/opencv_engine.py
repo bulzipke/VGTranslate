@@ -129,8 +129,8 @@ boxes = non_max_suppression(np.array(rects), probs=confidences)
 results = []
  
 # loop over the bounding boxesa
-print boxes
-print time.time()-t_time
+print(boxes)
+print(time.time()-t_time)
 for (startX, startY, endX, endY) in boxes:
 	# scale the bounding box coordinates based on the respective
 	# ratios
