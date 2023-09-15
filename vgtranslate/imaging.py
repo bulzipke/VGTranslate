@@ -102,7 +102,7 @@ def get_text_wh(text, font, draw, mw):
     h = len(text.strip().split("\n"))*(height+1)
     w = 0
     for line in text.strip().split("\n"):
-        cw = draw.textsize(line, font=font)
+        cw, ch = draw.textsize(line, font=font)  # Split the tuple into its components
         if cw > w and cw <= mw:
             w = cw
     return w,h
