@@ -1,4 +1,4 @@
-FROM python:2.7-slim
+FROM python:3.8
 
 # Install libcurl, libssl headers, and build tools
 RUN apt-get update && apt-get install -y \
@@ -26,4 +26,4 @@ EXPOSE 4404
 WORKDIR /app/vgtranslate
 
 # Command to run the application
-CMD ["python2", "serve.py", "--debug-extra"]
+CMD ["python", "serve.py", "--debug-extra"]

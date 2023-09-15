@@ -6,3 +6,5 @@
 **/screenshots
 **/data
 vgtranslate/config.json
+*.egg-info
+*.egg
