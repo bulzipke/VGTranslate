@@ -389,7 +389,8 @@ class APIHandler(http.server.BaseHTTPRequestHandler):
 
         data = self._send_request("vision.googleapis.com", 443, uri, "POST", body)
         output = json.loads(data)
-
+        print("google output")
+        print(output)
         if output.get("responses", [{}])[0].get("fullTextAnnotation"):
             return output['responses'][0]['fullTextAnnotation'], output
         else:
@@ -577,6 +578,7 @@ def start_api_server2():
 
  
 def main():
+    print "starting server"
     global g_debug_mode
     if not config.load_init():
         return
