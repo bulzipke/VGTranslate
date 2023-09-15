@@ -578,6 +578,7 @@ def start_api_server2():
 
  
 def main():
+    print "starting server"
     global g_debug_mode
     if not config.load_init():
         return

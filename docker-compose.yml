@@ -1,0 +1,11 @@
+version: '3'
+
+services:
+  vgtranslate:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - ./vgtranslate/config.json:/app/vgtranslate/config.json
+    ports:
+      - "4404:4404"
