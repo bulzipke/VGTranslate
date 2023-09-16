@@ -90,7 +90,8 @@ If you prefer containerized deployment, VGTranslate is Docker-ready. Here's how 
 
 1. Clone the repository using `git clone https://gitlab.com/spherebeaker/vgtranslate.git`.
 2. Navigate to the directory with `cd vgtranslate`.
-3. Build and run the container with `docker-compose up --build`.
+3. Copy `default_config.json` to `config.json` (in the vgtranslate folder) and modify the configuration to point to the OCR/MT APIs you want to use (see the Examples section above).
+4. Build and run the container with `docker-compose up --build`.
 
 This will spin up a VGTranslate instance accessible on port 4404 of your machine.
 
