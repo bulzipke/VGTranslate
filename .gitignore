@@ -8,3 +8,4 @@
 vgtranslate/config.json
 *.egg-info
 *.egg
+docker-compose.local.yml
