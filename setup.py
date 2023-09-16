@@ -11,8 +11,8 @@ def main(args=None):
 
     required_packages = ["Pillow==8.4.0", "numpy==1.22.3",
                          #"opencv-python==3.4.17.63",
-                         "pytesseract==0.2.4","pycrypto==2.6", "pycurl",
-                         "pyttsx"#, "gender-guess"
+                         "pytesseract==0.2.4","pycryptodome==3.19.0", "pycurl",
+                         "pyttsx3"#, "gender-guess"
                          ]
 
     test_required_packages = ["nose", "coverage"]
