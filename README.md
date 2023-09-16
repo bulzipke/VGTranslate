@@ -78,3 +78,36 @@ Refer to [Google Cloud's Billing Management](https://cloud.google.com/billing/do
     "local_server_enabled": true
 }
 ```
+
+## Docker Deployment
+
+If you prefer containerized deployment, VGTranslate is Docker-ready. Here's how you can set it up:
+
+### Prerequisites
+- Ensure you have [Docker](https://www.docker.com/get-started) and [Docker Compose](https://docs.docker.com/compose/install/) installed on your machine.
+
+### Steps:
+
+1. Clone the repository using `git clone https://gitlab.com/spherebeaker/vgtranslate.git`.
+2. Navigate to the directory with `cd vgtranslate`.
+3. Build and run the container with `docker-compose up --build`.
+
+This will spin up a VGTranslate instance accessible on port 4404 of your machine.
+
+## VSCode DevContainers
+
+For developers using Visual Studio Code, VGTranslate supports the DevContainers feature, allowing you to create a consistent development environment with ease.
+
+### Prerequisites:
+- [Visual Studio Code](https://code.visualstudio.com/)
+- [Remote - Containers extension](https://marketplace.visualstudio.com/items?itemName=ms-vscode-remote.remote-containers) for VS Code
+
+### Steps:
+
+1. Ensure you've cloned the VGTranslate repository.
+2. Open Visual Studio Code.
+3. Use the command palette (`Ctrl+Shift+P`) and select `Remote-Containers: Open Folder in Container`.
+4. Navigate to and select the `vgtranslate` directory.
+5. VS Code will build and start the dev container based on the `Dockerfile` and `.devcontainer/devcontainer.json` configurations.
+
+Once inside the container, you can develop and test VGTranslate as if you were on a local environment, but with the consistency and isolation of a container.
